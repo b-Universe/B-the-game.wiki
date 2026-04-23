@@ -1,3 +1,4 @@
+## [[Home]]
 ### [[Character Creation]]
 * [[Selecting a Player Style]]
 * [[Player Heritage & Body Types]]
