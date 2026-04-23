@@ -43,9 +43,9 @@ The **Heritage** is your Soul Architecture, while the **Body Type** is your curr
 ## Methods of Acquisition
 
 * **Infection:** **Neural** accounts can use Pathogens to infect and take permanent control of NPCs, adding them to their neural player collection of that type.
-* **Construction:** High Synthetic accounts can build new **Automaton** bodies from scrap metal, energy cells, and processors.
-* **Recruitment:** **Standard** or **Ironman** accounts can use wealth or influence to convince NPCs to join their player collection permanently.
-* **Reanimation:** **Ethereal** users focusing on **Necrotic** power can raise some fallen entities as permanent **Preserved** players.
+* **Construction:** High Synthetic players can build new **Automaton** bodies from scrap metal, energy cells, and processors.
+* **Recruitment:** Players can use wealth or influence to convince NPCs to join their player collection permanently.
+* **Reanimation:** **Ethereal** players focusing on **Necrotic** power can raise some fallen entities as **Reanimated** players or **Minions**.
 
 ---
 <table width="100%">
