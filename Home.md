@@ -5,8 +5,11 @@ B is a fun MMORPG. It focuses on rewards based on your efficiency with using the
 ## Table of Contents
 Character Creation and Progression
 - [Selecting a Player Style](https://github.com/b-Universe/B-the-game/wiki/Selecting-a-Player-Style): Ironman, Standard, and Neural beginnings
-- [The Integrity Axis](): The Bio-Synthetic scale
 - [Heritage and Body Types](): Standard, Mythical, and Anomalous vessels
+- [The Integrity Axis](): The Bio-Synthetic scale
 - [Archetypes and Roles](): Primary and Secondary power mapping.
 - [Powersets](): Comprehensive list of Melee, Ranged, Defense, Resistance, Support, Control, Neural, and Utility pools.
 - [Total Level Progression](): How account-wide levels influence individual player performance.
+
+---
+[ **Next: Character Creation →** ](Character-Creation)
