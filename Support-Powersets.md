@@ -47,7 +47,7 @@ Support powersets are the backbone of any group. They focus exclusively on resto
 
 > Note: These powersets require specific blends of Synthetic, Mutation, and Purity to unlock through advanced character development.
 
-* **System-Sync (Synthetic + Pure):** Fusing tactical software with peak human intuition. Allies gain "Predictive Guard," granting them a guaranteed **Perfect Dodge** once every 30 seconds.
+* **System-Sync (Synthetic + Pure):** Fusing tactical software with peak human intuition. Allies gain **Predictive Guard**, granting them a better reflexes to dodge attacks.
 * **Bio-Electronic Stim (Synthetic + Mutation):** Using synthetic nodes to trigger evolutionary adrenaline spikes. Provides a massive, temporary boost to all stats with zero **System Latency**.
 * **Ethereal Battery (Ethereal + Synthetic/Mutation):** Converting spiritual **Ethereal** energy into a usable charge for others. Acts as a mobile recharging station for allies using aetheric powersets.
 
@@ -55,10 +55,10 @@ Support powersets are the backbone of any group. They focus exclusively on resto
 
 ## Synergy Overview: The B Multiplier
 
-In a **Neural** group, Support players act as the "Signal Booster."
+In a **Neural** group, Support players act as the Signal Booster.
 
 * **The Battery:** By managing the health and energy of the group, Support players allow **Resistance** anchors to soak more damage and **Ranged** players to fire indefinitely.
-* **Sync Factor:** The effectiveness of Support buffs scales with **Distributed Efficiency**. In a full group of 10, a single **Tactical Overlay** can make the entire group functionally unerring.
+* **Sync Factor:** The effectiveness of Support buffs scales with **Distributed Efficiency**.
 
 ---
 <table width="100%">
