@@ -66,6 +66,6 @@ Regardless of the chosen set, all melee players benefit from the account-wide **
 <table width="100%">
   <tr>
     <td align="left">← <a href="The-Integrity-Axis"><b>Character Creation: The Integrity Axis</b></a></td>
-    <td align="right"><a href="Ranged-Powersets"><b>Powersets: Ranged Powersets</b></a> →</td>
+    <td align="right"><a href="Ranged-Powersets"><b>Ranged Powersets</b></a> →</td>
   </tr>
 </table>
