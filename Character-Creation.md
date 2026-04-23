@@ -1,5 +1,3 @@
-# Character Creation
-
 Creating your first player in B is the most critical decision in your journey. Unlike traditional MMOs where characters are discarded or exist in isolation, your player roster in B represents a persistent network of focus points. These players contribute to your account-wide Total Level and define the Efficiency of your collective efforts, whether you are at the computer or AFK.
 
 To build a functional entity, you must navigate through three core structural choices that dictate your combat capabilities, resource requirements, and role in a cluster.
