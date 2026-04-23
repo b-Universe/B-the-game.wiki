@@ -48,6 +48,9 @@ The **Heritage** is your Soul Architecture, while the **Body Type** is your curr
 * **Reanimation:** **Ethereal** users focusing on **Necrotic** power can raise some fallen entities as permanent **Preserved** players.
 
 ---
-[ **← Previous: Selecting a Player Style** ](Selecting-a-Player-Style) | [ **Next: The Integrity Axis →** ](The-Integrity-Axis)
-
-[^1]: **Note:** Heritage is immutable once a player is created, but Body Type shifts constantly based on upgrades and mutations.
+<table width="100%">
+  <tr>
+    <td align="left">← <a href="Selecting-a-Player-Style"><b>Selecting a Player Style</b></a></td>
+    <td align="right"><a href="The-Integrity-Axis"><b>The Integrity Axis</b></a> →</td>
+  </tr>
+</table>
