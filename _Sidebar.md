@@ -22,3 +22,6 @@
 * [[Acquisition]]
 * [[AFK & Automation]]
 * [[The Processing Base]]
+
+---
+[ **← Previous: Character Creation** ](Character-Creation) | [ **Next: Player Heritage & Body Types →** ](Player-Heritage-&-Body-Types)
