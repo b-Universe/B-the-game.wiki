@@ -33,7 +33,7 @@ Melee powersets are designed for high-impact, close-quarters engagement. In **B*
 
 ---
 
-## Mutated Melee [ +100% Mutated Exclusive ]
+## Mutated & Ethereal Melee [ +100% Mutated Exclusive ]
 
 **Theme:** Evolutionary weaponry, psychokinetic projections, and visceral fury.
 
