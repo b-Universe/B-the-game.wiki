@@ -1,5 +1,3 @@
-# Powersets: Resistance Powersets
-
 Resistance powersets focus on damage mitigation, survival throughput, and the ability to soak incoming fire. Unlike **Defense**, which focuses on avoidance, **Resistance** ensures that the damage that does land is minimized through physical or energetic hardening.
 
 ---
