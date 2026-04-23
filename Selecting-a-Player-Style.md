@@ -1,4 +1,3 @@
-# Selecting a Player Style
 You can have multiple players on your account and can choose how they play each of them - this is your **Player Roster**.
 
 Players can pick between changing these Player Styles at any time, depending on their **Heritage**, **Body Type**, and their player's **Integrity**. You also can choose to play manually, idle by going AFK, or by logging off and assuming AFK where you last were.
