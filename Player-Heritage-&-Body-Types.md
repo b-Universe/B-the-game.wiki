@@ -1,5 +1,3 @@
-# Player Heritage & Body Types
-
 The **Heritage** is your Soul Architecture, while the **Body Type** is your current physical state. Every player sits on a triangular scale ranging from -100% (Absolute Technological Replacement) to +100% (Absolute Biological Mutation) based on their interaction with the **Integrity Axis**.
 
 ---
