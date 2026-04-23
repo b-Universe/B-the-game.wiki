@@ -39,4 +39,9 @@ Hivemind/Mastermind focused, Multiplying **Efficiency** through shared systems o
 **`Sync: Distributed Efficiency`** - The player’s **Efficiency** scales with the proximity of other Neural players connected. Players with higher **Integrity** can develop near perfect **Efficiency**.
 
 ---
-[ **← Previous: Character Creation** ](Character-Creation) | [ **Next: Player Heritage & Body Types →** ](Player-Heritage-&-Body-Types)
+<table width="100%">
+  <tr>
+    <td align="left">← <a href="Character-Creation"><b>Character Creation</b></a></td>
+    <td align="right"><a href="Player-Heritage-&-Body-Types"><b>Player Heritage & Body Types</b></a> →</td>
+  </tr>
+</table>
