@@ -70,7 +70,7 @@ If every player on your account dies, the account enters a stasis period. You wi
 ---
 <table width="100%">
   <tr>
-    <td align="left">← <a href="Player-Heritage-&-Body-Types"><b>Player Heritage & Body Types</b></a></td>
-    <td align="right"><a href="Archetypes-&-Powerset-Mapping"><b>Archetypes & Powerset Mapping</b></a> →</td>
+    <td align="left">← <a href="Player-Heritage-&-Body-Types"><b>Character Creation: Player Heritage & Body Types</b></a></td>
+    <td align="right"><a href="Archetypes-&-Powerset-Mapping"><b>Character Creation: Archetypes & Powerset Mapping</b></a> →</td>
   </tr>
 </table>
