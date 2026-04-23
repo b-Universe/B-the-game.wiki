@@ -27,10 +27,8 @@ The baseline experience. These players function as independent entities that can
 
 **Adaptive Link** - The player’s **Efficiency** scales with the proximity of other players in the party. Can be affected by other players.
 
-Neural [ Collective Will, Lower baseline stats ]
+## Neural [ Collective Will, Lower baseline stats ]
 Hivemind/Mastermind focused, Multiplying **Efficiency** through shared systems or minds of your Neural players.
-
-## Player Type: Gestalt, Synchronized, or Shared-Minds
 
 ### Inheritable Skills:
 **Sync: Shared Vision** - If one player in their group sees an enemy, players connected in the group can detect it together. Higher levels of **Synthetic** and **Mutation Integrity** and closer proximity to the group increase the ability to do this, regardless of their individual line-of-sight or their own detection.
