@@ -68,4 +68,9 @@ Transitioning away from a **Neural** link is a traumatic mechanical process.
 If every player on your account dies, the account enters a stasis period. You will not be able to create a new character until 24 hours after your last player creation. Establish a **Processing Base** or **Isolation Bed** early to store backups of your players.
 
 ---
-[ **← Previous: Player Heritage & Body Types** ](Player-Heritage-&-Body-Types) | [ **Next: Archetypes & Powerset Mapping →** ](Archetypes-&-Powerset-Mapping)
+<table width="100%">
+  <tr>
+    <td align="left">← <a href="Player-Heritage-&-Body-Types"><b>Player Heritage & Body Types</b></a></td>
+    <td align="right"><a href="Archetypes-&-Powerset-Mapping"><b>Archetypes & Powerset Mapping</b></a> →</td>
+  </tr>
+</table>
