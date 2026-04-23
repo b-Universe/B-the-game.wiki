@@ -47,11 +47,11 @@ Melee powersets are designed for high-impact, close-quarters engagement. In **B*
 
 ## Hybrid Exclusives [ Discoverable ]
 
-*Note: These powersets are currently disabled. They require specific blends of Synthetic, Mutation, and Purity to unlock through advanced character development.*
+> *Note: These powersets unavailable for your character creation. They require specific blends of Synthetic, Mutation, and Purity to unlock through advanced character development.*
 
-* **[LOCKED] Quantum B Fu (Synthetic + Pure):** Martial arts utilizing short-range telemetry-warps. Strikes occur from multiple angles simultaneously.
-* **[LOCKED] Necrotic Engine (Synthetic + Ethereal):** Reanimating mechanical parts with soul-energy to create self-repairing weapons.
-* **[LOCKED] Unstable Singularity (Mutation + Synthetic):** Forcing anti-matter into biological cells. High damage output, but creates a chance for the player to detonate upon death.
+* **Quantum B Fu (Synthetic + Pure):** Martial arts utilizing short-range telemetry-warps. Strikes occur from multiple angles simultaneously.
+* **Necrotic Engine (Synthetic + Ethereal):** Reanimating mechanical parts with soul-energy to create self-repairing weapons.
+* **Unstable Singularity (Mutation + Synthetic):** Forcing anti-matter into biological cells. High damage output, but creates a chance for the player to detonate upon death.
 
 ---
 
