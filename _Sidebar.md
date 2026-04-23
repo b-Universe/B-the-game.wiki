@@ -10,11 +10,11 @@
 ### **Powersets**
 * [[Melee Powersets]]
 * [[Ranged Powersets]]
-* [[Resistance]]
-* [[Defense]]
-* [[Support]]
-* [[Control]]
-* [[Neural & Minions]]
+* [[Resistance Powersets]]
+* [[Defense Powersets]]
+* [[Support Powersets]]
+* [[Control Powersets]]
+* [[Neural & Minion Powersets]]
 
 ### **Infrastructure**
 * [[Acquisition]]
