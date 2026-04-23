@@ -3,15 +3,13 @@
 * [[Selecting a Player Style]]
 * [[Player Heritage & Body Types]]
 * [[The Integrity Axis]]
-
-### **Mechanics**
 * [[Archetypes & Powersets]]
 * [[Total Level Progression]]
-* [[The Lifecycle]]
+* [[Identification]]
 
 ### **Powersets**
-* [[Powersets: Melee Powersets]]
-* [[Powersets: Ranged Powersets]]
+* [[Melee Powersets]]
+* [[Ranged Powersets]]
 * [[Resistance]]
 * [[Defense]]
 * [[Support]]
