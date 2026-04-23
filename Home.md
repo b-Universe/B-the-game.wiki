@@ -14,7 +14,6 @@ Character Creation and Progression
 ---
 <table width="100%">
   <tr>
-    <td align="left"></td>
     <td align="right"><a href="Character-Creation"><b>Character Creation</b></a> →</td>
   </tr>
 </table>
