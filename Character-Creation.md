@@ -19,4 +19,9 @@ To build a functional entity, you must navigate through three core structural ch
 Before you begin, understand that in B, players do not log out. They remain in the world to perform assigned tasks. If your entire player roster is lost or dies, you will not be able to create a new character until 24 hours after your last player creation. Every choice made during creation scales your ability to survive.
 
 ---
-[ **← Previous: Home** ](Home) | [ **Next: Selecting a Player Style →** ](Selecting-a-Player-Style)
+<table width="100%">
+  <tr>
+    <td align="left">← <a href="Home"><b>Home</b></a></td>
+    <td align="right"><a href="Selecting-a-Player-Style"><b>Selecting a Player Style</b></a> →</td>
+  </tr>
+</table>
