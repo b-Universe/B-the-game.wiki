@@ -12,4 +12,9 @@ Character Creation and Progression
 - [Total Level Progression](): How account-wide levels influence individual player performance.
 
 ---
-[ **Next: Character Creation →** ](Character-Creation)
+<table width="100%">
+  <tr>
+    <td align="left"></td>
+    <td align="right"><a href="Character-Creation"><b>Character Creation</b></a> →</td>
+  </tr>
+</table>
