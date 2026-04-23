@@ -57,7 +57,7 @@ Ranged players in a **Neural** cluster are the primary Shredders. While the mele
 ---
 <table width="100%">
   <tr>
-    <td align="left">← <a href="Ranged-Powersets"><b>Ranged Powersets</b></a></td>
+    <td align="left">← <a href="Melee-Powersets"><b>Melee Powersets</b></a></td>
     <td align="right"><a href="Defense-Powersets"><b>Defense Powersets</b></a> →</td>
   </tr>
 </table>
