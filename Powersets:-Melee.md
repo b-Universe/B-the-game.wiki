@@ -32,7 +32,7 @@ Melee powersets are designed for high-impact, close-quarters engagement. In **B*
 
 ---
 
-## 3. Mutated Melee [ +100% Mutated Exclusive ]
+## Mutated Melee [ +100% Mutated Exclusive ]
 
 **Theme:** Evolutionary weaponry, psychokinetic projections, and visceral fury.
 **Synergy:** These sets rely on **Evolutionary Overcome**. They are volatile and gain significant power as the player takes damage or enters a **Feral Instinct** state.
