@@ -1,5 +1,3 @@
-# Melee Powersets
-
 Melee powersets are designed for high-impact, close-quarters engagement. In **B**, your physical composition dictates not just the damage you deal, but the very nature of the weapon you wield. Access to these pools is governed by your position on the **Bio-Synthetic Scale**.
 
 ---
