@@ -63,3 +63,11 @@ Regardless of the chosen set, all melee players benefit from the account-wide **
 
 * **The Engagement:** A player using **Vibratory Resonance** or **Psionic Bladestorm** draws enemy attention.
 * **The Shred:** Player's **Sync** multipliers from the rest of the group increases the melee player’s **Accuracy** and **Critical** chance.
+
+---
+<table width="100%">
+  <tr>
+    <td align="left">← <a href="The-Integrity-Axis"><b>The Integrity Axis</b></a></td>
+    <td align="right"><a href="Powersets:-Ranged-Powersets"><b>Powersets: Ranged Powersets</b></a> →</td>
+  </tr>
+</table>
