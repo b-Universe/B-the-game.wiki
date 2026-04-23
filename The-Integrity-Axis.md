@@ -57,8 +57,8 @@ Integrity is a zero-sum system: to gain in one area, you must sacrifice in anoth
 
 Transitioning away from a **Neural** link is a traumatic mechanical process.
 
-* **Firmware Severance (Synthetic):** Requires a **Processing Base** for a Logic Purge. Explicit instructions (Scripts) are wiped. They must be manually reprogrammed for solo play. Consequence: **System Latency** (-20% attack speed for 48 hours).
-* **Neural Scabbing (Biological):** Requires a high-nutrient **Isolation Bed** and 24-hour physical quarantine. Hive-receptors are cauterized. Consequence: **Phantom Link Syndrome** (**Individualist Fatigue** and massive energy drain).
+* **Firmware Severance (Synthetic):** Requires a **Processing Base** for a Logic Purge weakening them with **System Latency** for some time.
+* **Neural Scabbing (Biological):** Requires a high-nutrient **Isolation Bed** and a scientific procedure weaking them with **Phantom Link Syndrome** and a final diminishing **Individualist Fatigue**, increasingly reducing their Efficiency.
 
 ---
 
