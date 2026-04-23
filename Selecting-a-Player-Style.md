@@ -24,7 +24,7 @@ The baseline experience. These players function as independent entities that can
 
 **`Integrity Versatility`** - Can maintain moderate levels of both **Synthetic and**  **Mutation Integrity** simultaneously with significantly reduced penalties for Signal Interference or health issues.
 
-**Adaptive Link** - The player’s **Efficiency** scales with the proximity of other players in the party. Can be affected by other players.
+**`Adaptive Link`** - The player’s **Efficiency** scales with the proximity of other players in the party. Can be affected by other players.
 
 ## Neural [ Collective Will, Lower baseline stats ]
 Hivemind/Mastermind focused, Multiplying **Efficiency** through shared systems or minds of your Neural players.
