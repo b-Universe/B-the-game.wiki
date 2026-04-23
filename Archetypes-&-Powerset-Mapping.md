@@ -56,7 +56,7 @@ Your initial **Integrity** selection on the **Bio-Synthetic Scale** acts as a fi
 ### Synthetic Integrity (-)
 Leaning toward the **Synthetic Path** unlocks **Industrial** and **Networking** powersets. 
 - **~50% Synthetic:** Players begin to lose access to high-tier **Ethereal** magic pools.
-- **100% Synthetic (Automaton):** Access to **Ethereal** and **Primal** powersets is entirely disabled.
+- **100% Synthetic (Automaton):** Access to **Ethereal** and **Primal** powersets are entirely disabled.
 
 ### Mutation Integrity (+)
 Leaning toward the **Mutated Path** unlocks **Primal** and **Pathogen** powersets. 
