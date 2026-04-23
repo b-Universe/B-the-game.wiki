@@ -1,12 +1,10 @@
-### [[Home]]
-
-### **The Core**
+### [[Character Creation]]
 * [[Selecting a Player Style]]
 * [[Player Heritage & Body Types]]
 * [[The Integrity Axis]]
 
 ### **Mechanics**
-* [[Archetypes & Powerset Mapping]]
+* [[Archetypes & Powersets]]
 * [[Total Level Progression]]
 * [[The Lifecycle]]
 
@@ -17,7 +15,7 @@
 * [[Defense]]
 * [[Support]]
 * [[Control]]
-* [[Neural & Pets]]
+* [[Neural & Minions]]
 
 ### **Infrastructure**
 * [[Acquisition]]
