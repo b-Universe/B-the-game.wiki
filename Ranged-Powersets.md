@@ -38,7 +38,7 @@ Ranged powersets are the primary method for dealing high-volume damage from a po
 
 ---
 
-## Hybrid Exclusives [ Locked / Developmental ]
+## Hybrid Exclusives [ Discoverable ]
 
 > *Note: These powersets require specific blends of Synthetic, Mutation, and Purity to unlock through advanced character development.*
 
