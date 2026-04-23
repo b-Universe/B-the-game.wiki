@@ -1,5 +1,3 @@
-# Powersets: Neural and Minion Powersets
-
 Neural and Minion powersets focus on the command and control of multiple autonomous or semi-autonomous entities. Unlike the **Thralls** found in Control sets, these entities often function as specialized members of your **Group**, capable of following complex scripts, managing resources, and providing sustained presence in the world even when you are AFK.
 
 ---
