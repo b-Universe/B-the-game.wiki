@@ -49,7 +49,7 @@ Because the Total Level is a sum of your player roster, the death of a permanent
 -----
 <table width="100%">
   <tr>
-    <td align="left">← <a href="Neural-&-Minion-Powersets"><b>Neural and Minion Powersets</b></a></td>
+    <td align="left">← <a href="Neural-&-Minion-Powersets"><b>Neural & Minion Powersets</b></a></td>
     <td align="right"><a href="The-Lifecycle"><b>The Lifecycle</b></a> →</td>
   </tr>
 </table>
