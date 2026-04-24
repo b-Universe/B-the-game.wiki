@@ -12,6 +12,8 @@ To build a functional entity, you must navigate through three core structural ch
    - Selecting your Soul Architecture. This chooses your starting vessel (Human, Mythical, or Anomalous) and determines your affinity for specific **Energy Sources**.
 3. **[[The Integrity Axis]]**
    - Balancing your physical composition. Here you define your flex between **Synthetic**, **Mutation**, and **Purity** to unlock specific Archetype playstyles and powersets.
+4. **[[Identification & Alignment]]**
+   - Establishing your player’s presence. This is finally when you define your unique name, history, and current moral standing within the world.
 
 ---
 
