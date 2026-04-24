@@ -71,7 +71,7 @@ Ethereal Thralls are permanent as long as the player has the **Energy Source** t
 <table width="100%">
   <tr>
     <td align="left">← <a href="Support-Powersets"><b>Support Powersets</b></a></td>
-    <td align="right"><a href="Neural-and-Pets"><b>Neural and Pets</b></a> →</td>
+    <td align="right"><a href="Neural-&-Minion-Powersets"><b>Neural & Minion Powersets</b></a> →</td>
   </tr>
 </table>
 
