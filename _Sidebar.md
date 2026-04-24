@@ -5,7 +5,7 @@
 * [[The Integrity Axis]]
 * [[Archetypes & Powersets]]
 * [[Total Level Progression]]
-* [[Identification]]
+* [[Identification & Alignment]]
 
 ### **Powersets**
 * [[Melee Powersets]]
