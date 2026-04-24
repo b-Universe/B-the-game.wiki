@@ -47,10 +47,9 @@ Because the Total Level is a sum of your player roster, the death of a permanent
   * **Wipe Risk:** If your Total Level hits zero due to a full roster wipe, the Wipe Protocol prevents any new progress for 24 hours from the last creation timestamp.
 
 -----
-
 <table width="100%">
   <tr>
-    <td align="left">← <a href="Neural-and-Pets"><b>Neural and Pets</b></a></td>
+    <td align="left">← <a href="Neural-and-Minion-Powersets"><b>Neural and Minion Powersets</b></a></td>
     <td align="right"><a href="The-Lifecycle"><b>The Lifecycle</b></a> →</td>
   </tr>
 </table>
